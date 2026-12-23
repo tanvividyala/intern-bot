@@ -6326,6 +6326,7 @@
   "NetApp:45500454",
   "NetApp:45500455",
   "NetApp:45752497",
+  "NetApp:46316529",
   "Netflix:790313241540",
   "Netflix:790315673635",
   "Netflix:790317916733",
@@ -6417,6 +6418,7 @@
   "Oracle:354946",
   "Oracle:354948",
   "Oracle:354949",
+  "Oracle:354950",
   "Oracle:354951",
   "Oracle:354953",
   "Oracle:354954",
@@ -6456,6 +6458,8 @@
   "Patreon:ace576d6-f480-43b8-a529-549fefb2046d",
   "Patreon:b492a008-4218-4ec8-91dc-0fb512027849",
   "Patreon:cefe07ab-ba4f-48cc-86b9-a88b1859a95c",
+  "PayPal:/job/Bangalore-Karnataka-India/Cybersecurity-Intern---Product---AI-Security_R0139912",
+  "PayPal:/job/Bangalore-Karnataka-India/Machine-Learning--AI-Intern_R0139940",
   "PayPal:/job/Bangalore-Karnataka-India/Software-Engineer-Intern_R0138921",
   "PayPal:/job/Beijing-China/PaaS-AI-Infrastructure---Agents-Intern_R0138820",
   "PayPal:/job/Central-Singapore-Singapore/Cyber-Defense-Intern_R0138932",
@@ -7301,6 +7305,8 @@
   "Zoox:fbc2a7a6-b916-4f3f-b825-a4b3d5d60852",
   "eBay:/job/Bengaluru-India/Software-Engineer-Intern_R0069699",
   "eBay:/job/Dublin/Intern-SWE--Cloud-DB---Storage_R0077961",
+  "eBay:/job/Dublin/Intern-SWE--Cloud-Platform_R0078074",
+  "eBay:/job/Dublin/Intern-SWE--Hadoop-Platform_R0077963",
   "eBay:/job/Kleinmachnow/Intern-Category-Mgmt-Fashion--f-m-d-_R0075958",
   "eBay:/job/Kleinmachnow/Intern-Seller-Community--m-f-d-_R0076401"
 ]
